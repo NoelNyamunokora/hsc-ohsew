@@ -1,0 +1,2 @@
+<img src="<?php echo e(asset('images/hsc-logo.png')); ?>" alt="HSC Logo" <?php echo e($attributes); ?> />
+<?php /**PATH D:\hsc-ohsew-system\resources\views/components/application-logo.blade.php ENDPATH**/ ?>
