@@ -44,7 +44,6 @@ class SetupDmoAndPmdUsers extends Seeder
                 'district_id' => $district->id,
                 'province_id' => null,  // DMO is district-level
                 'assignment_type' => 'district',
-                'ec_number' => 'DMO-' . time(),
             ]
         );
 
@@ -83,7 +82,6 @@ class SetupDmoAndPmdUsers extends Seeder
                 'district_id' => null,
                 'province_id' => $province->id,  // PMD is province-level
                 'assignment_type' => 'province',
-                'ec_number' => 'PMD-' . time(),
             ]
         );
 

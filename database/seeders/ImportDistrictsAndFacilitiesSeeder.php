@@ -46,7 +46,10 @@ class ImportDistrictsAndFacilitiesSeeder extends Seeder
             // Find or create province
             $province = Province::where('name', $provinceName)->first();
             if (!$province) {
-                $province = Province::create(['name' => $provinceName]);
+                $province = Province::create([
+                    'name' => $provinceName,
+                    'code' => strtoupper(substr(preg_replace('/[^a-zA-Z]/', '', $provinceName), 0, 3)),
+                ]);
                 $this->command->info("Created province: $provinceName");
             }
 

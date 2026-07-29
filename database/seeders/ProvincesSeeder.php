@@ -3,27 +3,23 @@
 namespace Database\Seeders;
 
 use Illuminate\Database\Seeder;
-use App\Models\Province;
+use Illuminate\Support\Facades\DB;
 
 class ProvincesSeeder extends Seeder
 {
     public function run(): void
     {
-        $provinces = [
-            ['name' => 'Harare', 'code' => 'HAR'],
-            ['name' => 'Bulawayo', 'code' => 'BUL'],
-            ['name' => 'Manicaland', 'code' => 'MAN'],
-            ['name' => 'Mashonaland Central', 'code' => 'MSC'],
-            ['name' => 'Mashonaland East', 'code' => 'MSE'],
-            ['name' => 'Mashonaland West', 'code' => 'MSW'],
-            ['name' => 'Masvingo', 'code' => 'MAS'],
-            ['name' => 'Midlands', 'code' => 'MID'],
-            ['name' => 'Matabeleland North', 'code' => 'MBN'],
-            ['name' => 'Matabeleland South', 'code' => 'MBS'],
-        ];
-
-        foreach ($provinces as $province) {
-            Province::create($province);
-        }
+        DB::table('provinces')->insertOrIgnore([
+            ['code' => 'HAR', 'name' => 'Harare'],
+            ['code' => 'MED', 'name' => 'Mashonaland East'],
+            ['code' => 'MAC', 'name' => 'Mashonaland Central'],
+            ['code' => 'MAW', 'name' => 'Mashonaland West'],
+            ['code' => 'MAN', 'name' => 'Manicaland'],
+            ['code' => 'MID', 'name' => 'Midlands'],
+            ['code' => 'MAS', 'name' => 'Masvingo'],
+            ['code' => 'MBN', 'name' => 'Matabeleland North'],
+            ['code' => 'MBS', 'name' => 'Matabeleland South'],
+            ['code' => 'BUL', 'name' => 'Bulawayo'],
+        ]);
     }
 }

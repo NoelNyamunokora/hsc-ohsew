@@ -12,13 +12,14 @@ class DatabaseSeeder extends Seeder
             ProvincesSeeder::class,
             DistrictsSeeder::class,
             FacilityTypesSeeder::class,
-            FacilitiesSeeder::class,
             DepartmentsSeeder::class,
             DesignationsSeeder::class,
             DepartmentDesignationSeeder::class,
             EscalationRulesSeeder::class,
             RolesAndPermissionsSeeder::class,
-            SuperAdminSeeder::class,  // ← Must be INSIDE the run() method
+            SuperAdminSeeder::class,
+            ImportDistrictsAndFacilitiesSeeder::class,
+            SetupDmoAndPmdUsers::class,
         ]);
     }
 }

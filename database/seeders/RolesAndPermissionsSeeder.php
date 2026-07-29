@@ -88,7 +88,7 @@ class RolesAndPermissionsSeeder extends Seeder
         $dmo->givePermissionTo([
             'view all incidents', 'escalate incidents',
             'view investigations', 'view claims',
-            'view district reports', 'view medical assessments',
+            'view facility reports', 'view medical assessments',
         ]);
 
         // Labour Inspector (Ministry/District level)
@@ -96,7 +96,7 @@ class RolesAndPermissionsSeeder extends Seeder
         $labourInspector->givePermissionTo([
             'view all incidents', 'escalate incidents',
             'view investigations', 'view claims',
-            'view district reports', 'create investigations',
+            'view facility reports', 'create investigations',
         ]);
 
         // NSSA Officer (National Social Security Authority)
